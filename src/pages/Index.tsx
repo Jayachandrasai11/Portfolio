@@ -9,6 +9,7 @@ import WelcomeScreen from "@/components/WelcomeScreen";
 const AboutSection = lazy(() => import("@/components/AboutSection"));
 const SkillsSection = lazy(() => import("@/components/SkillsSection"));
 const ProjectsSection = lazy(() => import("@/components/ProjectsSection"));
+const HackathonSection = lazy(() => import("@/components/HackathonSection"));
 const ResearchSection = lazy(() => import("@/components/ResearchSection"));
 const ExperienceSection = lazy(() => import("@/components/ExperienceSection"));
 const ContactSection = lazy(() => import("@/components/ContactSection"));
@@ -51,6 +52,7 @@ const Index = () => {
       <Suspense fallback={<div className="h-20" />}>
         <AboutSection />
         <SkillsSection />
+        <HackathonSection />
         <ProjectsSection />
         <ResearchSection />
         <ExperienceSection />

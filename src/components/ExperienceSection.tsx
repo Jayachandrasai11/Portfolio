@@ -22,6 +22,13 @@ const timeline = [
     period: "Nov 2025 – Jan 2026",
     description: "Designed and built an AI-powered recruitment automation platform to eliminate manual resume screening inefficiencies by implementing intelligent candidate ranking, semantic matching, and real-time hiring insights for recruiters.",
   },
+  {
+    type: "experience",
+    title: "Vera AI Engine — Participant",
+    org: "magicpin AI Challenge",
+    period: "May 2026",
+    description: "Architected a Deterministic Expert System using FastAPI and Redis to automate growth messaging for merchants. Built a resilient evaluation engine featuring Hinglish intent detection and sub-10ms latency logic.",
+  },
 ];
 
 const ExperienceSection = () => {

@@ -108,6 +108,58 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    id: 3,
+    title: "Vera Message Engine (Magicpin AI Challenge)",
+    subtitle: "AI-Driven Merchant Growth & Engagement System",
+    problem: "Local businesses (gyms, salons, restaurants, pharmacies, dentists) struggle to grow because:\n\n• They don't know when to run offers or campaigns\n• Messages sent to customers are often generic and low-converting\n• No system combines real-time signals (search, demand, seasonality) with business data\n• Lack of intelligent automation leads to missed revenue opportunities\n\nThis results in poor engagement, low conversion rates, and inefficient growth strategies.",
+    challenges: [
+      "Decision-Making Complexity\nUnderstanding when and what to communicate using trigger signals (search spike, demand drop, festival, etc.), merchant performance data, and category-specific behavior.",
+      "System Design Challenges\nBuilding a deterministic system (no randomness), designing a clean decision → action → message pipeline, and maintaining state across API calls.",
+      "Message Optimization Challenges\nAvoiding generic messaging, ensuring high specificity (₹, %, real data), and maintaining category-specific tone (gym vs pharmacy vs salon).",
+      "Real-World Constraints\nOne clear CTA per message, no spam (suppression logic required), and fast response (<300ms) for production readiness."
+    ],
+    solution: "I designed and developed a deterministic AI-style message engine (Vera Brain) that helps merchants grow by sending the right message at the right time.\n\nCore Approach:\n• Built a FastAPI backend simulating real-world AI assistant APIs\n• Developed a decision engine combining triggers + merchant context\n• Created scoring-optimized templates across 5 business categories\n• Implemented stateful context handling for real-time interactions\n• Designed reply handling system for conversational flows",
+    features: [
+      { icon: "🧠", title: "Decision Engine", desc: "Analyzes triggers, merchant metrics, and offers to choose the best next action." },
+      { icon: "✍️", title: "Smart Message Composer", desc: "Generates high-conversion messages using real numbers (₹, %, demand) while maintaining category tone." },
+      { icon: "🎯", title: "Action-Oriented CTA System", desc: "Ensures one clear CTA per message designed for maximum response rate." },
+      { icon: "🔁", title: "Reply Handling System", desc: "Interprets user responses (yes / no / later) and continues or stops workflows intelligently." },
+      { icon: "🔐", title: "Suppression Logic", desc: "Prevents repeated or spammy messaging to ensure better user experience." },
+      { icon: "📡", title: "API-Based Architecture", desc: "Supports /context to store data, /tick to generate decisions, and /reply to handle responses." }
+    ],
+    techCategories: [
+      { title: "Backend", items: ["Python", "FastAPI"] },
+      { title: "Logic Layer", items: ["Rule-Based Decision Engine", "Template-Based Message Composer"] },
+      { title: "Data Handling", items: ["JSON-based structured datasets", "In-memory context store"] },
+      { title: "Testing", items: ["Custom Judge Simulator (30+ test scenarios)"] }
+    ],
+    impact: [
+      { value: "⏱️", label: "Reduced decision time from manual thinking → instant automated insights" },
+      { value: "🎯", label: "Improved engagement with highly specific, context-driven messages" },
+      { value: "📈", label: "Enabled businesses to act on real-time demand signals" },
+      { value: "🧠", label: "Simulated AI assistant behavior without heavy LLM dependency" }
+    ],
+    color: "#FF9F43",
+    preview: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=600&fit=crop",
+    year: "2026",
+    github: "https://github.com/Jayachandrasai11/Vera-message-engine",
+    live: "https://vera-message-engine-production.up.railway.app/",
+    researchProblems: [
+      {
+        problem: "Generic Marketing Messages\nGeneric marketing messages lead to low engagement and poor conversion.",
+        solution: "Built a context-aware message engine that combines trigger + merchant data to generate highly specific and actionable messages."
+      },
+      {
+        problem: "Ignored Real-Time Signals\nBusinesses fail to act on real-time demand signals (e.g., search spikes).",
+        solution: "Implemented a rule-based decision engine that detects opportunities and suggests immediate actions (campaigns, offers, retention pushes)."
+      },
+      {
+        problem: "Inconsistent Industry Tone\nDifferent industries require different communication styles (e.g., Healthcare vs Fitness).",
+        solution: "Designed category-specific templates and tone systems for Healthcare (clinical), Fitness (energetic), Food (practical), and Beauty (friendly)."
+      }
+    ],
+  },
 ];
 
 export const projectCards: ProjectCard[] = projects.map(p => ({

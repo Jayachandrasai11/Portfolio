@@ -93,7 +93,7 @@ const ProjectsSection = () => {
         </motion.div>
 
         <div className="space-y-4">
-          {projectCards.map((project, index) => (
+          {projectCards.filter(p => p.id !== 3).map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
         </div>
